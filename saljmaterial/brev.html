@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Säljbrev – Linjeproffs</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', Arial, sans-serif; font-size: 11pt; color: #212529; background: #f0f0f0; line-height: 1.7; }
+    .page { max-width: 210mm; margin: 2rem auto; background: #fff; padding: 22mm 20mm 20mm; box-shadow: 0 4px 24px rgba(0,0,0,0.12); min-height: 297mm; }
+
+    .letterhead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 3px solid #1a2e4a;
+    }
+    .brand-name { font-size: 20pt; font-weight: 700; color: #1a2e4a; }
+    .brand-name span { color: #f5a623; }
+    .brand-contact { font-size: 9pt; color: #6c757d; margin-top: 4px; line-height: 1.7; text-align: right; }
+
+    .recipient { margin-bottom: 2rem; }
+    .recipient p { font-size: 11pt; line-height: 1.7; }
+
+    .date-line { margin-bottom: 2rem; font-size: 10pt; color: #6c757d; }
+
+    .subject-line {
+      font-size: 13pt;
+      font-weight: 700;
+      color: #1a2e4a;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #f5a623;
+    }
+
+    .body-text p { margin-bottom: 1rem; font-size: 11pt; }
+
+    .highlight-box {
+      background: #f8f9fa;
+      border-left: 4px solid #f5a623;
+      padding: 12px 14px;
+      margin: 1.5rem 0;
+      border-radius: 0 6px 6px 0;
+    }
+    .highlight-box p { margin-bottom: 0.4rem; font-size: 10.5pt; }
+    .highlight-box p:last-child { margin-bottom: 0; }
+    .highlight-box strong { color: #1a2e4a; }
+
+    .cta-box {
+      background: #1a2e4a;
+      color: #fff;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 1.5rem 0;
+      font-size: 11pt;
+    }
+    .cta-box strong { color: #f5a623; display: block; font-size: 12pt; margin-bottom: 4px; }
+
+    .signature { margin-top: 2rem; }
+    .signature p { margin-bottom: 0.3rem; font-size: 11pt; }
+    .signature-name { font-weight: 700; font-size: 12pt; color: #1a2e4a; margin-top: 0.75rem; display: block; }
+    .signature-title { font-size: 10pt; color: #6c757d; }
+
+    .letter-footer {
+      margin-top: 3rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid #e9ecef;
+      font-size: 8.5pt;
+      color: #6c757d;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="no-print" style="text-align:center;padding:1rem;background:#1a2e4a;color:#fff;font-family:Inter,sans-serif;font-size:0.9rem;">
+  Säljbrev – Ctrl+P för utskrift &nbsp;|&nbsp; Se även: <a href="brev.txt" style="color:#f5a623;">brev.txt</a>
+</div>
+
+<div class="page">
+
+  <div class="letterhead">
+    <div>
+      <div class="brand-name">Linje<span>proffs</span></div>
+      <div style="font-size:9pt;color:#6c757d;margin-top:3px;">Professionell linjemarkering i Stockholm</div>
+    </div>
+    <div class="brand-contact">
+      [FYLL I TELEFONNUMMER]<br>
+      [FYLL I E-POSTADRESS]<br>
+      [FYLL I WEBBADRESS]<br>
+      Org.nr: [FYLL I ORG.NUMMER]
+    </div>
+  </div>
+
+  <div class="date-line">Stockholm, [FYLL I DATUM]</div>
+
+  <div class="recipient">
+    <p>
+      <strong>[BRF-NAMN]</strong><br>
+      Att: Styrelseordföranden<br>
+      [GATUADRESS]<br>
+      [POSTNUMMER ORT]
+    </p>
+  </div>
+
+  <div class="subject-line">Är det dags att förnya er parkeringsmarkering?</div>
+
+  <div class="body-text">
+    <p>Hej,</p>
+
+    <p>Jag heter [FYLL I NAMN] och driver <strong>Linjeproffs</strong> – ett lokalt företag som specialiserar sig på professionell linjemarkering för parkeringsplatser i Stockholm. Jag kontaktar er eftersom slitna och otydliga markeringar är en av de vanligaste källorna till konflikter i BRF:er, och ett enkelt problem att lösa.</p>
+
+    <div class="highlight-box">
+      <p><strong>Tre konkreta fördelar för er BRF:</strong></p>
+      <p>✓ <strong>Färre konflikter</strong> – Tydliga platser gör det omöjligt att missförstå vems plats som är vems.</p>
+      <p>✓ <strong>Bättre intryck</strong> – En välmarkerad parkering lyfter hela fastighetens standard och trivsel.</p>
+      <p>✓ <strong>Dokumenterat resultat</strong> – Ni får foto före och efter. Ni ser exakt vad ni betalar för.</p>
+    </div>
+
+    <p>Mina priser är transparenta och fasta: <strong>130 kr per plats</strong> (inomhus) eller <strong>165 kr per plats</strong> (utomhus), exklusive moms. En genomsnittlig BRF med 25 platser kostar alltså 3 250–4 125 kr plus transportavgift – och resultatet håller i flera år.</p>
+
+    <div class="cta-box">
+      <strong>Boka en kostnadsfri besiktning</strong>
+      Jag kommer ut, tittar på er parkering och ger er ett skriftligt prisförslag utan förpliktelser. Det kostar ingenting och tar 15–20 minuter.
+    </div>
+
+    <p>Hör av er på <strong>[FYLL I TELEFONNUMMER]</strong> eller <strong>[FYLL I E-POSTADRESS]</strong> – så bokar vi in ett tillfälle som passar er. Ni kan också läsa mer och se priser på <strong>[FYLL I WEBBADRESS]</strong>.</p>
+
+    <p>Med vänliga hälsningar,</p>
+  </div>
+
+  <div class="signature">
+    <span class="signature-name">[FYLL I NAMN]</span>
+    <span class="signature-title">Grundare &amp; utförare, Linjeproffs</span>
+    <p style="margin-top:0.5rem;font-size:10pt;color:#6c757d;">[FYLL I TELEFONNUMMER] &nbsp;·&nbsp; [FYLL I E-POSTADRESS]</p>
+  </div>
+
+  <div class="letter-footer">
+    <span>Linjeproffs &nbsp;·&nbsp; Org.nr: [FYLL I ORG.NUMMER] &nbsp;·&nbsp; Godkänd för F-skatt</span>
+    <span>Alla priser exkl. moms</span>
+  </div>
+
+</div>
+</body>
+</html>

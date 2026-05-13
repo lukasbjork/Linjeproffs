@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offert – Linjeproffs</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 11pt;
+      color: #212529;
+      background: #f0f0f0;
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 20mm 18mm 16mm;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    }
+
+    /* ─── HEADER ─── */
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 3px solid #1a2e4a;
+    }
+    .brand-name {
+      font-size: 22pt;
+      font-weight: 700;
+      color: #1a2e4a;
+      letter-spacing: -0.03em;
+    }
+    .brand-name span { color: #f5a623; }
+    .brand-info {
+      font-size: 9pt;
+      color: #6c757d;
+      margin-top: 4px;
+      line-height: 1.6;
+    }
+    .doc-type {
+      text-align: right;
+    }
+    .doc-type h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      color: #1a2e4a;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .doc-number {
+      font-size: 10pt;
+      color: #6c757d;
+      margin-top: 4px;
+    }
+
+    /* ─── META ROW ─── */
+    .meta-row {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .meta-box {
+      flex: 1;
+      background: #f8f9fa;
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .meta-box-title {
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #6c757d;
+      margin-bottom: 6px;
+    }
+    .meta-box p {
+      font-size: 10pt;
+      line-height: 1.6;
+      color: #212529;
+      margin: 0;
+    }
+    .meta-box strong { font-weight: 600; }
+
+    /* ─── TABLE ─── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1.5rem;
+      font-size: 10pt;
+    }
+    thead th {
+      background: #1a2e4a;
+      color: #fff;
+      padding: 9px 12px;
+      text-align: left;
+      font-size: 9pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    thead th:last-child,
+    thead th:nth-child(3),
+    thead th:nth-child(2) { text-align: right; }
+
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #e9ecef;
+      vertical-align: top;
+    }
+    tbody td:last-child,
+    tbody td:nth-child(3),
+    tbody td:nth-child(2) { text-align: right; white-space: nowrap; }
+
+    tbody tr:nth-child(even) td { background: #f8f9fa; }
+
+    .empty-row td { color: #adb5bd; font-style: italic; }
+
+    /* ─── SUMMARY ─── */
+    .summary-wrap {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 2.5rem;
+    }
+    .summary-box {
+      width: 260px;
+      border: 1px solid #e9ecef;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 14px;
+      font-size: 10pt;
+      border-bottom: 1px solid #e9ecef;
+    }
+    .summary-row:last-child { border-bottom: none; }
+    .summary-row.total {
+      background: #1a2e4a;
+      color: #fff;
+      font-weight: 700;
+      font-size: 11pt;
+    }
+    .summary-row.vat { background: #f8f9fa; }
+
+    /* ─── CONDITIONS ─── */
+    .conditions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      font-size: 9.5pt;
+    }
+    .condition-item strong { display: block; color: #1a2e4a; font-weight: 600; margin-bottom: 2px; }
+    .condition-item span { color: #6c757d; }
+
+    /* ─── NOTES ─── */
+    .notes {
+      background: #fff8e7;
+      border: 1px solid #f5a623;
+      border-left: 4px solid #f5a623;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 2.5rem;
+      font-size: 9.5pt;
+    }
+    .notes strong { display: block; margin-bottom: 4px; color: #1a2e4a; }
+
+    /* ─── SIGNATURE ─── */
+    .signature-section {
+      margin-top: 2rem;
+      border-top: 1px solid #e9ecef;
+      padding-top: 1.5rem;
+    }
+    .signature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 1rem;
+    }
+    .sig-box { }
+    .sig-label { font-size: 9pt; color: #6c757d; margin-bottom: 2.5rem; }
+    .sig-line {
+      border-bottom: 1px solid #212529;
+      padding-bottom: 4px;
+      margin-bottom: 4px;
+      color: #adb5bd;
+      font-size: 9pt;
+      min-height: 2rem;
+    }
+    .sig-name-label { font-size: 8.5pt; color: #6c757d; }
+
+    /* ─── FOOTER ─── */
+    .doc-footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e9ecef;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5pt;
+      color: #6c757d;
+    }
+
+    /* ─── PRINT ─── */
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; padding: 15mm 15mm 12mm; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="no-print" style="text-align:center;padding:1rem;background:#1a2e4a;color:#fff;font-family:Inter,sans-serif;font-size:0.9rem;">
+  Offertmall – tryck Ctrl+P för att skriva ut / spara som PDF &nbsp;|&nbsp;
+  <a href="../index.html" style="color:#f5a623;">← Tillbaka till hemsidan</a>
+</div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="doc-header">
+    <div>
+      <div class="brand-name">Linje<span>proffs</span></div>
+      <div class="brand-info">
+        [FYLL I TELEFONNUMMER]<br>
+        [FYLL I E-POSTADRESS]<br>
+        Org.nr: [FYLL I ORG.NUMMER]<br>
+        Godkänd för F-skatt
+      </div>
+    </div>
+    <div class="doc-type">
+      <h1>Offert</h1>
+      <div class="doc-number">
+        Offertnr: <strong>OFF-[FYLL I NUMMER]</strong><br>
+        Datum: <strong>[FYLL I DATUM]</strong><br>
+        Giltig t.o.m.: <strong>[DATUM + 30 DAGAR]</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- META -->
+  <div class="meta-row">
+    <div class="meta-box">
+      <div class="meta-box-title">Kund</div>
+      <p>
+        <strong>[FYLL I KUNDNAMN / BRF-NAMN]</strong><br>
+        [FYLL I KONTAKTPERSON]<br>
+        [FYLL I ADRESS]<br>
+        [FYLL I POSTNUMMER OCH ORT]
+      </p>
+    </div>
+    <div class="meta-box">
+      <div class="meta-box-title">Plats för arbete</div>
+      <p>
+        [FYLL I ARBETSPLATSENS ADRESS]<br>
+        [FYLL I POSTNUMMER OCH ORT]<br><br>
+        Typ: [inomhus / utomhus]
+      </p>
+    </div>
+    <div class="meta-box">
+      <div class="meta-box-title">Referens</div>
+      <p>
+        Er referens: [FYLL I]<br>
+        Vår referens: [FYLL I NAMN]<br>
+        Besiktningsdatum: [FYLL I DATUM]
+      </p>
+    </div>
+  </div>
+
+  <!-- TABELL -->
+  <table>
+    <thead>
+      <tr>
+        <th>Beskrivning</th>
+        <th style="width:60px;">Antal</th>
+        <th style="width:90px;">Enhetspris</th>
+        <th style="width:90px;">Totalt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Standard linjemarkering inomhus (borstning, mätning, ommålning, foto)</td>
+        <td></td>
+        <td>130,00 kr</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td>Avancerad linjemarkering utomhus (tjockare färg, lång hållbarhet, foto)</td>
+        <td></td>
+        <td>165,00 kr</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td>Transportavgift</td>
+        <td>1</td>
+        <td>1 800,00 kr</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td>Handikappsymbol (ISA-standard)</td>
+        <td></td>
+        <td>350–500 kr</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td>El-fordonssymbol (laddplats)</td>
+        <td></td>
+        <td>350–500 kr</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td>Platsnumrering</td>
+        <td></td>
+        <td>35,00 kr</td>
+        <td>–</td>
+      </tr>
+      <tr class="empty-row">
+        <td>[LÄGG TILL RAD VID BEHOV]</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="empty-row">
+        <td>[LÄGG TILL RAD VID BEHOV]</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SUMMARY -->
+  <div class="summary-wrap">
+    <div class="summary-box">
+      <div class="summary-row">
+        <span>Delsumma (exkl. moms)</span>
+        <span>[FYLL I] kr</span>
+      </div>
+      <div class="summary-row vat">
+        <span>Moms 25%</span>
+        <span>[FYLL I] kr</span>
+      </div>
+      <div class="summary-row total">
+        <span>Totalt att betala</span>
+        <span>[FYLL I] kr</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONDITIONS -->
+  <div class="conditions">
+    <div class="condition-item">
+      <strong>Betalningsvillkor</strong>
+      <span>30 dagar netto</span>
+    </div>
+    <div class="condition-item">
+      <strong>Offertens giltighetstid</strong>
+      <span>30 dagar från offertdatum</span>
+    </div>
+    <div class="condition-item">
+      <strong>Betalningssätt</strong>
+      <span>Bankgiro: [FYLL I BANKGIRO]</span>
+    </div>
+    <div class="condition-item">
+      <strong>F-skatt</strong>
+      <span>Godkänd för F-skatt</span>
+    </div>
+  </div>
+
+  <!-- NOTES -->
+  <div class="notes">
+    <strong>Viktigt att notera:</strong>
+    Alla priser i denna offert är exklusive moms (25%). Slutpriset fastställs efter besiktning och kan justeras om förutsättningarna ändras. Inga tillägg tillkommer utan er skriftliga godkännande.
+  </div>
+
+  <!-- SIGNATURE -->
+  <div class="signature-section">
+    <p style="font-size:9.5pt;color:#6c757d;margin-bottom:0.5rem;">För att acceptera denna offert, underteckna nedan och returnera en kopia.</p>
+    <div class="signature-grid">
+      <div class="sig-box">
+        <div class="sig-label">Linjeproffs</div>
+        <div class="sig-line"></div>
+        <div class="sig-name-label">Underskrift &amp; datum</div>
+      </div>
+      <div class="sig-box">
+        <div class="sig-label">Kund / BRF-ordförande</div>
+        <div class="sig-line"></div>
+        <div class="sig-name-label">Underskrift, namnförtydligande &amp; datum</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DOC FOOTER -->
+  <div class="doc-footer">
+    <span>Linjeproffs &nbsp;·&nbsp; Org.nr: [FYLL I ORG.NUMMER] &nbsp;·&nbsp; Godkänd för F-skatt</span>
+    <span>Alla priser exkl. moms &nbsp;·&nbsp; [FYLL I E-POSTADRESS]</span>
+  </div>
+
+</div>
+</body>
+</html>

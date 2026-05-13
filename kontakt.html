@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt &amp; Offert – Linjeproffs Stockholm</title>
+  <meta name="description" content="Kontakta Linjeproffs för offert på linjemarkering i Stockholm. Fyll i formuläret – vi svarar inom 24 timmar. Kostnadsfri besiktning och offert.">
+  <meta property="og:title" content="Kontakt &amp; Offert – Linjeproffs Stockholm">
+  <meta property="og:description" content="Begär offert för linjemarkering i Stockholm. Vi svarar inom 24 timmar – kostnadsfritt och utan förpliktelser.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://linjeproffs.se/kontakt.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="Linjeproffs startsida">
+      <div class="logo-icon">
+        <svg viewBox="0 0 20 20" fill="none">
+          <rect x="2" y="9" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/>
+          <rect x="2" y="4" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/>
+          <rect x="2" y="14" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/>
+        </svg>
+      </div>
+      <span class="logo-text">Linje<span>proffs</span></span>
+    </a>
+    <nav aria-label="Huvudnavigation">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="priser.html">Tjänster &amp; Priser</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="kontakt.html" class="btn btn-primary active">Begär offert</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="page-hero">
+  <div class="container">
+    <p class="section-label">Kostnadsfri offert</p>
+    <h1>Kontakta oss – vi svarar inom 24h</h1>
+    <p>Fyll i formuläret nedan så återkommer vi med en kostnadsfri offert. Inget köpkrav, inga förpliktelser.</p>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section>
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- FORMULÄR -->
+      <div class="contact-form-wrap">
+        <h2 class="section-title" style="margin-bottom:1.75rem;">Skicka en förfrågan</h2>
+
+        <!--
+          INSTRUKTION: Skapa ett gratis konto på https://formspree.io
+          Skapa ett nytt formulär och kopiera ditt formulär-ID.
+          Ersätt [FYLL I FORMSPREE-ID] nedan med ditt ID, t.ex. "xpzgwkrj"
+        -->
+        <form
+          action="https://formspree.io/f/[FYLL I FORMSPREE-ID]"
+          method="POST"
+          class="contact-form"
+        >
+          <input type="hidden" name="_subject" value="Ny offertförfrågan – Linjeproffs">
+          <input type="hidden" name="_next" value="kontakt.html?success=true">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="namn">Namn *</label>
+              <input type="text" id="namn" name="namn" required placeholder="Ditt namn">
+            </div>
+            <div class="form-group">
+              <label for="epost">E-postadress *</label>
+              <input type="email" id="epost" name="epost" required placeholder="din@email.se">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefon">Telefonnummer</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="070-000 00 00">
+            </div>
+            <div class="form-group">
+              <label for="platser">Ungefärligt antal platser</label>
+              <input type="number" id="platser" name="platser" min="1" placeholder="T.ex. 20">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="adress">Adress / Område *</label>
+            <input type="text" id="adress" name="adress" required placeholder="T.ex. Östermalm, BRF Solhöjden, Storgatan 5">
+          </div>
+
+          <div class="form-group">
+            <label for="typ">Typ av parkering</label>
+            <select id="typ" name="typ">
+              <option value="">Välj typ (valfritt)</option>
+              <option value="inomhus">Inomhus / Garage</option>
+              <option value="utomhus">Utomhus</option>
+              <option value="bada">Både inomhus och utomhus</option>
+              <option value="okant">Vet ej ännu</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="meddelande">Meddelande</label>
+            <textarea id="meddelande" name="meddelande" placeholder="Beskriv gärna er situation, önskemål eller frågor..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;padding:1rem;">
+            Skicka offertförfrågan →
+          </button>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;text-align:center;">Vi svarar inom 24 timmar. Dina uppgifter hanteras enligt GDPR.</p>
+        </form>
+      </div>
+
+      <!-- KONTAKTINFO -->
+      <div class="contact-info-wrap">
+        <h2 class="section-title" style="margin-bottom:1.75rem;">Kontaktuppgifter</h2>
+
+        <div class="contact-info-card">
+          <h3>Direktkontakt</h3>
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M3.654 1.328a.678.678 0 00-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 004.168 6.608 17.569 17.569 0 006.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 00-.063-1.015l-2.307-1.794a.678.678 0 00-.58-.122l-2.19.547a1.745 1.745 0 01-1.657-.459L5.482 8.062a1.745 1.745 0 01-.46-1.657l.548-2.19a.678.678 0 00-.122-.58L3.654 1.328z"/></svg>
+            </div>
+            <div>
+              <strong style="display:block;font-size:0.85rem;color:var(--text-muted);font-weight:500;">Telefon</strong>
+              <span>[FYLL I TELEFONNUMMER]</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M0 4a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H2a2 2 0 01-2-2V4zm2-1a1 1 0 00-1 1v.217l7 4.2 7-4.2V4a1 1 0 00-1-1H2zm13 2.383l-4.758 2.855L15 11.114v-5.73zm-.034 6.878L9.271 8.82 8 9.583 6.728 8.82l-5.694 3.44A1 1 0 002 13h12a1 1 0 00.966-.739zM1 11.114l4.758-2.876L1 5.383v5.73z"/></svg>
+            </div>
+            <div>
+              <strong style="display:block;font-size:0.85rem;color:var(--text-muted);font-weight:500;">E-post</strong>
+              <span>[FYLL I E-POSTADRESS]</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3.5a.5.5 0 00-1 0V9a.5.5 0 00.252.434l3.5 2a.5.5 0 00.496-.868L8 8.71V3.5z"/><path d="M8 16A8 8 0 108 0a8 8 0 000 16zm7-8A7 7 0 111 8a7 7 0 0114 0z"/></svg>
+            </div>
+            <div>
+              <strong style="display:block;font-size:0.85rem;color:var(--text-muted);font-weight:500;">Svarstid</strong>
+              <span>Vi svarar inom 24 timmar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <h3>Vad händer sen?</h3>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div style="display:flex;gap:0.85rem;align-items:flex-start;">
+              <div style="background:var(--yellow);color:var(--blue);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">1</div>
+              <div>
+                <strong style="font-size:0.9rem;">Ni skickar förfrågan</strong>
+                <p style="font-size:0.85rem;color:var(--text-muted);margin:0;">Via formuläret eller direkt via telefon/e-post.</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.85rem;align-items:flex-start;">
+              <div style="background:var(--yellow);color:var(--blue);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">2</div>
+              <div>
+                <strong style="font-size:0.9rem;">Vi bokar besiktning</strong>
+                <p style="font-size:0.85rem;color:var(--text-muted);margin:0;">Kostnadsfri besiktning på plats – vi ser vad som behöver göras.</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.85rem;align-items:flex-start;">
+              <div style="background:var(--yellow);color:var(--blue);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;">3</div>
+              <div>
+                <strong style="font-size:0.9rem;">Ni får offert</strong>
+                <p style="font-size:0.85rem;color:var(--text-muted);margin:0;">Tydlig, skriftlig offert med fast pris. Ni bestämmer om ni vill gå vidare.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAP PLACEHOLDER -->
+        <div class="map-placeholder">
+          <!-- [FYLL I: Byt ut mot Google Maps iframe för Stockholm] -->
+          🗺️ Karta – Stockholm och omnejd<br>
+          <small style="display:block;margin-top:0.25rem;">[FYLL I Google Maps iframe]</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="margin-bottom:0.5rem;">
+          <div class="logo-icon">
+            <svg viewBox="0 0 20 20" fill="none"><rect x="2" y="9" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/><rect x="2" y="4" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/><rect x="2" y="14" width="16" height="2.5" rx="1.25" fill="#1a2e4a"/></svg>
+          </div>
+          <span class="logo-text">Linje<span>proffs</span></span>
+        </a>
+        <p>Professionell linjemarkering för parkeringsplatser i Stockholm och omnejd.</p>
+        <p style="margin-top:0.5rem;font-size:0.8rem;color:rgba(255,255,255,0.35);">Alla priser exkl. moms</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sidor</h4>
+        <ul>
+          <li><a href="index.html">Startsida</a></li>
+          <li><a href="priser.html">Tjänster &amp; Priser</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Områden</h4>
+        <ul>
+          <li><a href="seo-sidor/linjemarkering-ostermalm.html">Östermalm</a></li>
+          <li><a href="seo-sidor/linjemarkering-sodermalm.html">Södermalm</a></li>
+          <li><a href="seo-sidor/linjemarkering-vasastan.html">Vasastan</a></li>
+          <li><a href="seo-sidor/linjemarkering-bromma.html">Bromma</a></li>
+          <li><a href="seo-sidor/linjemarkering-nacka.html">Nacka</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Kontakt</h4>
+        <p><strong>Telefon:</strong> [FYLL I TELEFONNUMMER]</p>
+        <p><strong>E-post:</strong> [FYLL I E-POSTADRESS]</p>
+        <p><strong>Svarstid:</strong> Inom 24 timmar</p>
+        <p><strong>Org.nr:</strong> [FYLL I ORG.NUMMER]</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Linjeproffs. Alla rättigheter förbehållna.</span>
+      <span>Godkänd för F-skatt &nbsp;·&nbsp; Alla priser exkl. moms</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

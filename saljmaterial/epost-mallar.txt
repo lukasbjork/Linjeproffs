@@ -1,0 +1,99 @@
+========================================
+LINJEPROFFS – E-POSTMALLAR
+========================================
+Tre mallar för olika situationer i säljprocessen.
+Ersätt alla [HAKPARENTES]-platshållare innan du skickar.
+========================================
+
+
+────────────────────────────────────────
+MALL 1: UPPFÖLJNING EFTER UTSKICKAT BREV
+(Skickas 5–7 dagar efter att brevet nått mottagaren)
+────────────────────────────────────────
+
+ÄMNE: Uppföljning – linjemarkering för [BRF-NAMN]
+
+Hej [NAMN],
+
+Jag hörde av mig för en liten tid sedan angående linjemarkering för
+er parkering. Jag ville bara höra om ni fått brevet och om det väckte
+några frågor.
+
+Jag erbjuder en kostnadsfri besiktning utan förpliktelser – det tar
+15–20 minuter och ni får ett skriftligt prisförslag direkt efteråt.
+
+Hör gärna av er på [TELEFONNUMMER] eller svara på detta mail.
+
+Med vänliga hälsningar,
+[NAMN]
+Linjeproffs
+[TELEFONNUMMER] | [E-POST] | [WEBBADRESS]
+
+
+────────────────────────────────────────
+MALL 2: OFFERTBEKRÄFTELSE
+(Skickas efter att kund visat intresse och offert tagits fram)
+────────────────────────────────────────
+
+ÄMNE: Offert för linjemarkering – [BRF-NAMN] (OFF-[NUMMER])
+
+Hej [NAMN],
+
+Tack för att ni tog er tid att prata med mig. Som överenskommet
+bifogar jag offert (OFF-[NUMMER]) för linjemarkering av er
+parkeringsplats.
+
+Sammanfattning:
+• [ANTAL] parkeringsplatser ([TYP])
+• [TILLÄGG om tillämpligt]
+• Total: [BELOPP] kr exkl. moms
+
+Offerten är giltig i 30 dagar från dagens datum. Jag svarar gärna
+på frågor – hör av er när som helst.
+
+För att bekräfta, svara på detta mail eller ring mig på [TELEFONNUMMER].
+
+Med vänliga hälsningar,
+[NAMN]
+Linjeproffs
+[TELEFONNUMMER] | [E-POST] | [WEBBADRESS]
+
+Bilaga: Offert OFF-[NUMMER].pdf
+
+
+────────────────────────────────────────
+MALL 3: UPPFÖLJNING EFTER AVSLUTAT JOBB
+(Skickas 1–2 dagar efter att jobbet är klart och fakturan är skickad)
+────────────────────────────────────────
+
+ÄMNE: Tack för förtroendet – och en liten tjänst
+
+Hej [NAMN],
+
+Tack för att ni anlitade Linjeproffs! Det var ett roligt uppdrag och
+jag hoppas ni är nöjda med resultatet. Foton från jobbet hittar ni
+bifogade nedan om ni inte redan fått dem.
+
+EN LITEN TJÄNST:
+Om ni är nöjda med arbetet skulle det betyda enormt mycket om ni
+kunde lämna en kort recension på Google. Det tar under en minut och
+hjälper andra BRF:er att hitta oss.
+
+Klicka här för att lämna recension:
+[FYLL I LÄNK TILL GOOGLE-RECENSION]
+
+ÅRSABONNEMANG – SLIPP TÄNKA PÅ DET NÄSTA GÅNG:
+Med vårt årsabonnemang på 12 kr/plats/månad sköter vi återkommande
+service automatiskt – och ni får 50% rabatt på transportavgiften.
+Hör av er om ni är intresserade, så berättar jag mer.
+
+Tack igen och välkommen att höra av er nästa gång!
+
+Med vänliga hälsningar,
+[NAMN]
+Linjeproffs
+[TELEFONNUMMER] | [E-POST] | [WEBBADRESS]
+
+Bilagor: Foton före och efter.
+
+========================================
