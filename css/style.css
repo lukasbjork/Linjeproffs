@@ -300,60 +300,6 @@ nav .btn-primary { color: var(--blue); padding: 0.5rem 1.1rem; }
 .usp-card h3 { color: var(--blue); margin-bottom: 0.5rem; }
 .usp-card p { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
 
-/* ─── REVIEWS ─── */
-.reviews-section { background: var(--gray); }
-.reviews-section .section-header { text-align: center; margin-bottom: 3rem; }
-.reviews-section .section-intro { margin-left: auto; margin-right: auto; }
-.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.review-card {
-  background: var(--white);
-  border-radius: 14px;
-  padding: 1.75rem;
-  box-shadow: var(--shadow);
-  position: relative;
-  overflow: hidden;
-}
-.review-card::before {
-  content: '\201C';
-  position: absolute;
-  top: -0.5rem;
-  left: 1rem;
-  font-size: 6rem;
-  font-weight: 800;
-  color: var(--yellow);
-  opacity: 0.12;
-  line-height: 1;
-  pointer-events: none;
-}
-.stars { color: #f5a623; font-size: 1.1rem; margin-bottom: 0.85rem; letter-spacing: 2px; }
-.review-text {
-  font-size: 0.95rem;
-  color: var(--text);
-  margin-bottom: 1rem;
-  font-style: italic;
-  line-height: 1.7;
-}
-.review-author {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-.review-avatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: var(--blue);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--white);
-  font-weight: 700;
-  font-size: 0.85rem;
-  flex-shrink: 0;
-}
-.review-name { font-weight: 600; font-size: 0.9rem; }
-.review-role { font-size: 0.8rem; color: var(--text-muted); }
-
 /* ─── CTA BANNER ─── */
 .cta-banner {
   background: var(--blue);
@@ -774,7 +720,6 @@ nav .btn-primary { color: var(--blue); padding: 0.5rem 1.1rem; }
   .areas-grid { grid-template-columns: repeat(3, 1fr); }
   .values-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
-  .reviews-grid { grid-template-columns: 1fr; }
   .subscription-card { grid-template-columns: 1fr; }
   .seo-price-row { grid-template-columns: 1fr; }
 }
