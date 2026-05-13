@@ -37,33 +37,37 @@ if (hamburger && nav) {
 // ─── QUOTE CALCULATOR ───
 const calcPlatser = document.getElementById('calc-platser');
 const calcTyp = document.getElementById('calc-typ');
-const calcResultBox = document.getElementById('calc-result');
 const calcWarning = document.getElementById('calc-warning');
 const calcPlatserTotal = document.getElementById('calc-platser-total');
 const calcTransport = document.getElementById('calc-transport');
-const calcSubtotal = document.getElementById('calc-subtotal');
 const calcTotal = document.getElementById('calc-total');
+const calcBreakdown = document.getElementById('calc-breakdown');
+const calcPrompt = document.getElementById('calc-prompt');
 
 const TRANSPORT = 1800;
 const MIN_ORDER = 2500;
 
 function updateCalc() {
-  if (!calcPlatser || !calcTyp || !calcResultBox) return;
+  if (!calcPlatser || !calcTyp) return;
 
   const platser = parseInt(calcPlatser.value) || 0;
   const pris = parseInt(calcTyp.value) || 130;
-
   const platserTotal = platser * pris;
   const subtotal = platserTotal + TRANSPORT;
-  const warning = subtotal < MIN_ORDER && platser > 0;
 
-  if (calcPlatserTotal) calcPlatserTotal.textContent = formatSEK(platserTotal);
-  if (calcTransport) calcTransport.textContent = formatSEK(TRANSPORT);
-  if (calcSubtotal) calcSubtotal.textContent = formatSEK(subtotal);
-  if (calcTotal) calcTotal.textContent = formatSEK(subtotal);
-
-  if (calcWarning) calcWarning.classList.toggle('visible', warning);
-  if (calcResultBox) calcResultBox.style.display = platser > 0 ? 'block' : 'none';
+  if (platser > 0) {
+    if (calcTotal) calcTotal.textContent = formatSEK(subtotal);
+    if (calcPlatserTotal) calcPlatserTotal.textContent = formatSEK(platserTotal);
+    if (calcTransport) calcTransport.textContent = formatSEK(TRANSPORT);
+    if (calcBreakdown) calcBreakdown.style.display = 'block';
+    if (calcPrompt) calcPrompt.style.display = 'none';
+    if (calcWarning) calcWarning.classList.toggle('visible', subtotal < MIN_ORDER);
+  } else {
+    if (calcTotal) calcTotal.textContent = '— kr';
+    if (calcBreakdown) calcBreakdown.style.display = 'none';
+    if (calcPrompt) calcPrompt.style.display = 'block';
+    if (calcWarning) calcWarning.classList.remove('visible');
+  }
 }
 
 function formatSEK(n) {

@@ -198,8 +198,13 @@
         </select>
       </div>
 
-      <div id="calc-result" style="display:none;">
-        <div class="calc-result">
+      <div id="calc-result">
+        <div class="calc-total-hero">
+          <div class="calc-total-label">Ungefärlig totalkostnad</div>
+          <div class="calc-total-price" id="calc-total">— kr</div>
+          <div class="calc-total-sub">exkl. moms &nbsp;·&nbsp; inkl. transportavgift</div>
+        </div>
+        <div class="calc-result" id="calc-breakdown" style="display:none;">
           <div class="calc-result-row">
             <span>Parkeringsplatser</span>
             <span class="amount" id="calc-platser-total">0 kr</span>
@@ -208,11 +213,8 @@
             <span>Transportavgift</span>
             <span class="amount" id="calc-transport">1 800 kr</span>
           </div>
-          <div class="calc-result-total">
-            <span>Totalt (exkl. moms)</span>
-            <span id="calc-total">0 kr</span>
-          </div>
         </div>
+        <p class="calc-prompt" id="calc-prompt">Fyll i antal parkeringsplatser ovan för att se ert pris.</p>
         <div class="calc-warning" id="calc-warning">
           ⚠️ Minimiorder är 2 500 kr exkl. moms. Justera antal platser eller kontakta oss för ett anpassat upplägg.
         </div>
